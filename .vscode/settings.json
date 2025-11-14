@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "build": "c",
+        "in.h": "c",
+        "socket.h": "c",
+        "system_error": "c",
+        "unistd.h": "c"
+    }
+}

@@ -1,0 +1,1 @@
+gcc fileT_Server.c -o server && gcc fileT_Client.c -o client 
